@@ -2,7 +2,7 @@
 
 ### AWS & DevOps Engineer | Cloud & Platform Engineering
 
-I'm a Cloud and DevOps Engineer with 5+ years of experience building, automating, and operating cloud infrastructure and Kubernetes platforms.
+I'm a Cloud and DevOps Engineer with 6+ years of experience building, automating, and operating cloud infrastructure and Kubernetes platforms.
 
 My focus is on designing reliable infrastructure, Infrastructure as Code, container orchestration, and CI/CD automation.
 
@@ -11,7 +11,7 @@ My focus is on designing reliable infrastructure, Infrastructure as Code, contai
 - **Cloud:** AWS
 - **Infrastructure as Code:** Terraform, Terragrunt
 - **Containers:** Docker, Kubernetes, Amazon EKS
-- **CI/CD:** GitHub Actions, Jenkins, Azure DevOps
+- **CI/CD:** GitHub Actions, Azure DevOps
 - **GitOps:** Argo CD
 - **Operating Systems:** Linux
 - **Scripting:** Bash, Python
@@ -30,5 +30,4 @@ More hands-on AWS and DevOps projects.
 
 ### 🤝 Let's Connect
 
-- GitHub: https://github.com/Ahmed-Maher164
 - LinkedIn: https://www.linkedin.com/in/maher16
